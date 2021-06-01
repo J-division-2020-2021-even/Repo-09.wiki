@@ -37,6 +37,9 @@ A dispensing and pouring system for automated dosing and filling of microbiologi
  * Upgrades and maintenance for existing machinery
 
 ### Requirements
+• Agar plate • Aspirator • Bunsen burner • Colorimeter • centrifuge • Condenser• Fume hood • Microscope • Microtiter plate • Plate reader • Rotary evaporator • Spectrophotometer • Thermometer • Vortex mixer • Static mixer
+• Erlenmeyer flask • Florence flask • Volumetric flask • Buchner flask
+• Beaker • Boiling tube • Buchner funnel • Burette • Conical measure • Crucible • Cuvette • Gas syringe • Graduated cylinder • Pipette • Petri dish • Separating funnel • Solet extractor • Test tube • Thistle tube • Watch glass
 
 
 
