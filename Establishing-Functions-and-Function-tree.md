@@ -1,4 +1,5 @@
 # Establishing Functions
+## List of Functions
 |sl no.|Functions from User Perspective| Functions from Designer perspective|
 |------|-------------------------------|-----------------------------------|
 |1|filling the media in petri plate| on/off indication|
@@ -11,3 +12,6 @@
 |8| |capping of petri plate|
 |9| |sense capped petri plate|
 |10| |move capped petri plate aside|
+
+# Function Tree
+
