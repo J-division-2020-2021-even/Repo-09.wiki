@@ -34,12 +34,12 @@
 ## Design 3
 | Objective| Score allocated| Justification|
 |----------|----------------|--------------|
-|Cost||
-|Safety||
-|Maintenance||
-|Ease of use||
-|Portability||
-|Total|
+|Cost|+4|cost spent for robotic arm is saved|
+|Safety|-8|plate may break while placing|
+|Maintenance|+6|Its can easily be repaired|
+|Ease of use|-7|Opening and closing of petri-plate is difficult|
+|Portability|0|No difference in size and weight compared to design 1|
+|Total|-5| |
 
 ## Design 4
 | Objective| Score allocated| Justification|
