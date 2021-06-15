@@ -9,3 +9,42 @@
 |Score(+)| |
 |Score(-)| |
 |Total| |
+
+# Justification
+## Design 1
+| Objective| Score allocated| Justification|
+|----------|----------------|--------------|
+|Cost|4|
+|Safety|8|
+|Maintenance|6|
+|Ease of use|7|
+|Portability|4|
+
+## Design 2
+| Objective| Score allocated| Justification|
+|----------|----------------|--------------|
+|Cost|4|
+|Safety|8|
+|Maintenance|6|
+|Ease of use|7|
+|Portability|4|
+
+## Design 3
+| Objective| Score allocated| Justification|
+|----------|----------------|--------------|
+|Cost|4|
+|Safety|8|
+|Maintenance|6|
+|Ease of use|7|
+|Portability|4|
+
+## Design 4
+| Objective| Score allocated| Justification|
+|----------|----------------|--------------|
+|Cost|4|
+|Safety|8|
+|Maintenance|6|
+|Ease of use|7|
+|Portability|4|
+
+
