@@ -6,3 +6,6 @@
 |Maintenance|
 |Ease of use|
 |Space consumption|
+|Score(+)|
+|Score(-)|
+|Total|
