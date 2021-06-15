@@ -1,5 +1,5 @@
 # PUGH Chart
-|objectives|weightage|design1|design2|design3|design4|
+|objectives|weightage|Design1|Design2|Design3|Design4|
 |----------|---------|-------|-------|-------|-------|
 |Cost|4|
 |Safety|8|
@@ -24,31 +24,31 @@
 ## Design 2
 | Objective| Score allocated| Justification|
 |----------|----------------|--------------|
-|Cost|4|
-|Safety|8|
-|Maintenance|6|
-|Ease of use|7|
-|Portability|4|
+|Cost||
+|Safety||
+|Maintenance||
+|Ease of use||
+|Portability||
 |Total|
 
 ## Design 3
 | Objective| Score allocated| Justification|
 |----------|----------------|--------------|
-|Cost|4|
-|Safety|8|
-|Maintenance|6|
-|Ease of use|7|
-|Portability|4|
+|Cost||
+|Safety||
+|Maintenance||
+|Ease of use||
+|Portability||
 |Total|
 
 ## Design 4
 | Objective| Score allocated| Justification|
 |----------|----------------|--------------|
-|Cost|4|
-|Safety|8|
-|Maintenance|6|
-|Ease of use|7|
-|Portability|4|
+|Cost||
+|Safety||
+|Maintenance||
+|Ease of use||
+|Portability||
 |Total|
 
 
