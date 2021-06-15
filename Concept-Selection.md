@@ -2,8 +2,8 @@
 |objectives|weightage|Design1|Design2|Design3|Design4|
 |----------|---------|-------|-------|-------|-------|
 |Cost|4|Datum|+|+|
-|Safety|8|Datum|0|-|
-|Maintenance|6|Datum|-|+|
+|Safety|8|Datum|-|-|
+|Maintenance|6|Datum|0|+|
 |Ease of use|7|Datum|-|-|
 |Portability|4|Datum|+|0|
 |Score(+)| | 0|+8|10|
