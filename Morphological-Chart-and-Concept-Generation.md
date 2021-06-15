@@ -5,5 +5,6 @@
 ![design 1](https://github.com/J-division-2020-2021-even/Repo-09/blob/main/C%20design.png)
 
 # Concept Design 02 (1010)
+![design 02](https://github.com/J-division-2020-2021-even/Repo-09/commit/8a3d7bdee8b14284e29e7966bda678625e2992eb)
 # Concept Design 03(1067)
 ![design 3](https://github.com/J-division-2020-2021-even/Repo-09/blob/main/WhatsApp%20Image%202021-06-15%20at%207.55.55%20PM.jpeg)
