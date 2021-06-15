@@ -7,8 +7,8 @@
 |Ease of use|7|Datum|-|-|
 |Portability|4|Datum|+|0|
 |Score(+)| | 0|+8|10|
-|Score(-)| | 0|-13|-16|
-|Total| | 0|-5|-6|
+|Score(-)| | 0|-13|-15|
+|Total| | 0|-5|-5|
 
 # Justification
 ## Design 1
