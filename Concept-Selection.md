@@ -1,14 +1,14 @@
 # PUGH Chart
 |objectives|weightage|Design1|Design2|Design3|Design4|
 |----------|---------|-------|-------|-------|-------|
-|Cost|4|Datum|++|+|
-|Safety|8|Datum|--|-|
-|Maintenance|6|Datum|+|+|
-|Ease of use|7|Datum|--|-|
-|Portability|4|Datum|++|--|
-|Score(+)| | 0|+22|+10|
-|Score(-)| | 0|-30|-23|
-|Total| | 0|-8|-13|
+|Cost|4|Datum|++|+|+|
+|Safety|8|Datum|--|-|+|
+|Maintenance|6|Datum|+|+|-|
+|Ease of use|7|Datum|--|-|--|
+|Portability|4|Datum|++|--|+|
+|Score(+)| | 0|+22|+10|+16|
+|Score(-)| | 0|-30|-23|-20|
+|Total| | 0|-8|-13|-4|
 
 # Justification
 ## Design 1
@@ -44,11 +44,11 @@
 ## Design 4
 | Objective| Score allocated| Justification|
 |----------|----------------|--------------|
-|Cost||
-|Safety||
-|Maintenance||
-|Ease of use||
-|Portability||
-|Total|
+|Cost|+4|Cost spent on conveyer belt is saved|
+|Safety|+8|plates are kept in constant place|
+|Maintenance|-6|Repairing vertically moving clamp is not easy|
+|Ease of use|-14|Moving filler pipe and clamp vertically is difficult|
+|Portability|+4|
+|Total|-4|
 
 
