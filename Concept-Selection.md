@@ -48,7 +48,7 @@
 |Safety|+8|plates are kept in constant place|
 |Maintenance|-6|Repairing vertically moving clamp is not easy|
 |Ease of use|-14|Moving filler pipe and clamp vertically is difficult|
-|Portability|+4|
+|Portability|+4|It can easily be carried| 
 |Total|-4|
 
 
