@@ -17,4 +17,4 @@
 ![function tree](https://github.com/J-division-2020-2021-even/Repo-09/blob/main/Screenshot%20(17).png)
 
 # Clustering of Functions
-![Clustering of functions](https://github.com/J-division-2020-2021-even/Repo-09/blob/main/cluster%20function.png)
+![Clustering of functions](https://github.com/J-division-2020-2021-even/Repo-09/blob/main/c%20function.png)
